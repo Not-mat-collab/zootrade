@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZooTrade — Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">ZooTrade</a>
+    <div class="nav-links">
+      <span id="admin-name"></span>
+      <a href="#" id="logout-btn">Déconnexion</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Administration</h1>
+
+    <div class="admin-form card">
+      <h2>Ajouter / modifier un animal</h2>
+      <input type="hidden" id="edit-id">
+      <input type="text" id="name" placeholder="Nom de l'animal" required>
+      <input type="text" id="species" placeholder="Espèce (mammifere, reptile, oiseau, poisson)">
+      <textarea id="description" placeholder="Description"></textarea>
+      <input type="number" id="price" placeholder="Prix (€)" required>
+      <input type="number" id="stock" placeholder="Stock disponible">
+      <input type="text" id="imageUrl" placeholder="URL de l'image">
+      <button id="save-btn">Ajouter l'animal</button>
+      <button id="cancel-btn" style="display:none">Annuler</button>
+    </div>
+
+    <h2>Liste des animaux</h2>
+    <div id="admin-list"></div>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZooTrade — Catalogue</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">ZooTrade</a>
+    <div class="nav-links">
+      <a href="panier.html" id="panier-link">Panier (<span id="panier-count">0</span>)</a>
+      <a href="login.html" id="login-link">Connexion</a>
+      <a href="#" id="logout-btn" style="display:none">Déconnexion</a>
+    </div>
+  </nav>
+
+  <div class="hero-band">
+    <h1>ZooTrade</h1>
+        <p>La référence mondiale en acquisition d'animaux pour zoos professionnels</p>
+  </div>
+
+  <div class="container">
+    <h1>Nos animaux</h1>
+    <div class="filters">
+      <input type="text" id="search" placeholder="Rechercher un animal...">
+      <select id="filter-espece">
+        <option value="">Toutes les espèces</option>
+        <option value="mammifere">Mammifère</option>
+        <option value="reptile">Reptile</option>
+        <option value="oiseau">Oiseau</option>
+        <option value="poisson">Poisson</option>
+      </select>
+    </div>
+    <div class="catalogue-grid" id="catalogue-grid">
+      <p>Chargement...</p>
+    </div>
+  </div>
+
+  <script type="module" src="js/catalogue.js"></script>
+</body>
+</html>
